@@ -1,1 +1,2 @@
-# SIFT
+# Seminar-project KIV/ZVI
+This project was done as a part of subject KIV/ZVI at University of West Bohemia, Faculty of Applied Sciences. Its purpose is to automatically align two images using SIFT algorithm. The software allows to choose between OpenCV's optimized version or custom implementation made from scratch. Project mainly focuses on detecting keypoints and its features (oriented histograms) that are the core of the algorithm itself.
